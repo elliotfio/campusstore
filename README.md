@@ -180,7 +180,7 @@ Base URL: `http://localhost:5000/api`
 - verification des droits cote backend
 - decrémentation du stock quand une commande est validee
 
-## Idees d amelioration plus tard
+## Idées d'améliorations plus tard
 
 - vrai upload image (cloudinary/s3)
 - paiement Stripe
